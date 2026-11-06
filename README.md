@@ -1,35 +1,29 @@
-# Smart Robotic Arm
+# Egyptian Sign Language Recognition
 
 ## Project Overview
-Smart Robotic Arm is a college project that aims to develop a five-finger robotic hand controlled using Computer Vision techniques.
+This project aims to develop a Computer Vision and Machine Learning system that recognizes Egyptian Sign Language hand gestures and converts them into written Arabic letters.
 
-The system will use a camera to capture hand movements and process the images to recognize hand gestures. These gestures will then be translated into commands to control the robotic fingers.
+The system uses a camera to capture hand gestures, recognize the corresponding letters, and display them as Arabic text.
 
 ## Project Objectives
-- Detect and track human hand movements using Computer Vision.
-- Recognize hand gestures in real time.
-- Translate detected gestures into robotic hand movements.
-- Develop a five-finger robotic hand that imitates human hand movements.
+- Recognize Egyptian Sign Language hand gestures.
+- Convert hand gestures into written Arabic letters.
+- Support communication between deaf and hearing people.
+- Develop a simple and user-friendly recognition system.
 
-## Technologies
+## How It Works
+1. Capture hand gestures using a camera.
+2. Detect and track the hand using Computer Vision.
+3. Extract hand features.
+4. Classify gestures using Machine Learning.
+5. Display the recognized Arabic letters.
+
+## Technologies Used
 - Python
 - OpenCV
-- Computer Vision
-- Hand Tracking and Gesture Recognition
+- MediaPipe
+- Machine Learning
 
-## Project Workflow
-1. Capture hand movements using a camera.
-2. Detect hand landmarks and recognize gestures.
-3. Process the detected hand movements.
-4. Convert the results into control commands.
-5. Send commands to the robotic hand.
-6. Move the robotic fingers according to the recognized gestures.
+## Dataset
+The dataset will contain images or hand landmark data representing Egyptian Sign Language alphabet gestures.
 
-
-## Future Improvements
-- Improve gesture recognition accuracy.
-- Support more complex hand movements.
-- Optimize the response time between hand gestures and robotic movement.
-
-## Note
-The final hardware design and control mechanism will be determined during the development phase.
